@@ -48,6 +48,7 @@ jobs:
         with:
           name: compute-gym-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 1
 
       # Instrumented tests (VulkanBridgeInstrumentedTest) are intentionally NOT
       # run here: they dispatch real Vulkan compute work and only mean anything
